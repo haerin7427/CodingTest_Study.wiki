@@ -18,7 +18,7 @@
 |2023.01.19(목)|[최대공약수와 최소공배수](https://school.programmers.co.kr/learn/courses/30/lessons/12940)|LV1||프로그래머스|
 |2023.01.19(목)|[같은 숫자는 싫어](https://school.programmers.co.kr/learn/courses/30/lessons/12906)|LV1||프로그래머스|
 |2023.01.19(목)|[이상한 문자 만들기](https://school.programmers.co.kr/learn/courses/30/lessons/12930)|LV1||프로그래머스|
-|2023.01.19(목)|[폰켓몬](https://school.programmers.co.kr/learn/courses/30/lessons/1845)|LV1||프로그래머스|
+|2023.01.19(목)|[폰켓몬](https://school.programmers.co.kr/learn/courses/30/lessons/1845)|LV1|해시|프로그래머스|
 |2023.01.20(금)|[콜라츠 추측](https://school.programmers.co.kr/learn/courses/30/lessons/12943)|LV1||프로그래머스|
 |2023.01.20(금)|[제일 작은 수 제거하기](https://school.programmers.co.kr/learn/courses/30/lessons/12935)|LV1||프로그래머스|
 |2023.01.20(금)|[직사각형 별찍기](https://school.programmers.co.kr/learn/courses/30/lessons/12969)|LV1||프로그래머스|
