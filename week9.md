@@ -22,4 +22,4 @@
 |2023.03.10(금)|[숫자 블록](https://school.programmers.co.kr/learn/courses/30/lessons/12923)|LV2||프로그래머스|
 |2023.03.10(금)|[미로탈출](https://school.programmers.co.kr/learn/courses/30/lessons/159993)|LV2||프로그래머스|
 |2023.03.10(금)|[이모티콘 할인행사](https://school.programmers.co.kr/learn/courses/30/lessons/150368)|LV2||프로그래머스|
-|2023.03.10(금)|[유사 칸토어 비트열](https://school.programmers.co.kr/learn/courses/30/lessons/155651)|LV2||프로그래머스|
+|2023.03.10(금)|[유사 칸토어 비트열](https://school.programmers.co.kr/learn/courses/30/lessons/148652)|LV2||프로그래머스|
