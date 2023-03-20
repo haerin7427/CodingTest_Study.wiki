@@ -3,7 +3,7 @@
 ### 📋 문제
 |날짜|문제|난이도|유형|출처|
 |---|---|---|---|---|
-|2023.03.20(월)|[당구 연습](https://school.programmers.co.kr/learn/courses/30/lessons/169198)|LV1||프로그래머스|
+|2023.03.20(월)|[당구 연습](https://school.programmers.co.kr/learn/courses/30/lessons/169198)|LV2||프로그래머스|
 |2023.03.20(월)|[불량 사용자](https://school.programmers.co.kr/learn/courses/30/lessons/64064)|LV3||프로그래머스|
 |2023.03.20(월)|[입국심사](https://school.programmers.co.kr/learn/courses/30/lessons/43238)|LV3|이분탐색|프로그래머스|
 |2023.03.21(화)|[단속카메라](https://school.programmers.co.kr/learn/courses/30/lessons/42884)|LV3|탐욕법(Greedy)|프로그래머스|
