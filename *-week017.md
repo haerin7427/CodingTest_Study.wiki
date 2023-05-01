@@ -9,7 +9,7 @@
 |2023.05.01(월)|[3 x n 타일링](https://school.programmers.co.kr/learn/courses/30/lessons/12902)|LV2|DP|프로그래머스|
 |2023.05.02(화)|[강원도에 위치한 생산공장 목록 출력하기](https://school.programmers.co.kr/learn/courses/30/lessons/131112)|LV1|SQL|프로그래머스|
 |2023.05.02(화)|[여행경로](https://school.programmers.co.kr/learn/courses/30/lessons/43164)|LV3|DFS|프로그래머스|
-|2023.05.02(화)|[타겟 넘버](https://school.programmers.co.kr/learn/courses/30/lessons/43165)|LV3|DFS|프로그래머스|
+|2023.05.02(화)|[타겟 넘버](https://school.programmers.co.kr/learn/courses/30/lessons/43165)|LV2|DFS|프로그래머스|
 |2023.05.02(화)|[배달](https://school.programmers.co.kr/learn/courses/30/lessons/12978)|LV2|그래프|프로그래머스|
 |2023.05.03(수)|[아픈 동물 찾기](https://school.programmers.co.kr/learn/courses/30/lessons/59036)|LV1|SQL|프로그래머스|
 |2023.05.03(수)|[게임 맵 최단거리](https://school.programmers.co.kr/learn/courses/30/lessons/1844)|LV2|BFS|프로그래머스|
