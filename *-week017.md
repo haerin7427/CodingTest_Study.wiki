@@ -18,7 +18,7 @@
 |2023.05.04(목)|[나이 정보가 없는 회원 수 구하기](https://school.programmers.co.kr/learn/courses/30/lessons/131528)|LV1|SQL|프로그래머스|
 |2023.05.04(목)|[흉부외과 또는 일반외과 의사 목록 출력하기](https://school.programmers.co.kr/learn/courses/30/lessons/132203)|LV1|SQL|프로그래머스|
 |2023.05.04(목)|[입국심사](https://school.programmers.co.kr/learn/courses/30/lessons/43238)|LV3|이분탐색|프로그래머스|
-|2023.05.04(목)|[가장 먼 노드](https://school.programmers.co.kr/learn/courses/30/lessons/49189)|LV3|그래프|프로그래머스|
+|2023.05.04(목)|[징검다리 건너기](https://school.programmers.co.kr/learn/courses/30/lessons/64062)|LV3|이분탐색|프로그래머스|
 |2023.05.05(금)|[가장 비싼 상품 구하기](https://school.programmers.co.kr/learn/courses/30/lessons/131697)|LV1|SQL|프로그래머스|
 |2023.05.05(금)|[12세 이하인 여자 환자 목록 출력하기](https://school.programmers.co.kr/learn/courses/30/lessons/132201)|LV1|SQL|프로그래머스|
 |2023.05.05(금)|[디스크 컨트롤러](https://school.programmers.co.kr/learn/courses/30/lessons/42627)|LV3|Heap|프로그래머스|
